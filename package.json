@@ -41,7 +41,7 @@
     "react-navigation": "4.0.9",
     "react-navigation-stack": "1.9.0",
     "react-navigation-tabs": "2.5.5",
-    "uuid": "3.3.3"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@babel/core": "7.6.2",
